@@ -1,1 +1,2 @@
 this is git bash installed 
+lets do the changes to start the build automatically 
